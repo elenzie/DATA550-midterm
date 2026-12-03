@@ -60,17 +60,10 @@ DATA550-midterm/
 
 ## Instructions for Building the Report
 
-Install the R packages by running the following command in the RStudio Console:
+Install the R packages by running the following commands in the terminal:
 
 ```r
-install.packages(c(
-  "tidyverse",
-  "here",
-  "rmarkdown",
-  "knitr",
-  "gtsummary",
-  "kableExtra"
-))
+make install
 ```
 
 1. Clone the GitHub repository and open the project in RStudio.
@@ -79,6 +72,7 @@ install.packages(c(
 4. Open the Terminal in RStudio and run:
 
 ```bash
+make clean
 make
 ```
 
